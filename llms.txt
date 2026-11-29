@@ -1,0 +1,39 @@
+# Connie Yang
+
+> Connie Yang is the co-founder and CEO of Nth AI, a San Francisco company building Nexus, which turns plain English into the governed context layer enterprise AI runs on. She was previously an AI scientist at Microsoft, led a machine learning and AI practice with a $10M P&L at 3Cloud, is first author on two applied machine learning patents, and studied mathematics at Carnegie Mellon University.
+
+## Current role
+
+- Co-founder and CEO, Nth AI (2026 to present), San Francisco: https://nthai.app
+- Nth AI's product, Nexus, builds a connected data foundation, a governed semantic model and a knowledge graph from a plain-English request, inside the cloud a company already runs.
+- Nth AI was selected for Microsoft's FY27 Managed Partner Portfolio as an AI Native partner.
+
+## Career
+
+- 3Cloud, Director of Machine Learning and AI (2025 to 2026): led a large ML, data science and AI practice with a $10M P&L.
+- DesignMind, VP of Machine Learning and AI (2023 to 2025): led enterprise ML and generative AI engagements.
+- Passes, first employee and Head of Operations (2022 to 2023): built the founding team; $700K+ GMV in the first three months.
+- Pallet, Lead Data Scientist (2021 to 2022): shipped a transformer classification pipeline with 10x labeling throughput.
+- Microsoft, Data Scientist, Core Data Science (2017 to 2021): experimentation and causal inference; $150M+ revenue impact across Windows, Xbox and HoloLens; two patents; founded Microsoft's Women in Data Science community (1,000+ members).
+- Carnegie Mellon University, B.S. Computational and Applied Mathematics (2013 to 2017); accelerated PhD track in discrete mathematics.
+
+## Patents and research
+
+- Feature deployment readiness prediction (European patent, first author)
+- Using propensity score matching to determine metrics for unsampled computing devices (US patent, first author)
+- Comparing insights from inductive qualitative analysis versus automated NLP algorithms (IEEE publication)
+- Industry Advisory Board, University of Washington MS in Data Science
+
+## Media
+
+- Putting AI Agents to Work, Nth AI Executive Fireside at Microsoft Ignite 2026: https://www.youtube.com/watch?v=c6j6rxxjkP4
+- Operationalizing Responsible AI in QA, STARWEST 2025: https://starwest.techwell.com/speakers/connie-yang
+- Carnegie Mellon distinguished alumni spotlight: https://www.cmu.edu/mcs/news-events/2022/0601_connie-yang.html
+- Becoming a Leader in Data Science (podcast): https://podcasts.apple.com/us/podcast/becoming-a-leader-in-data-science/id1549430358?i=1000549862277
+
+## Contact
+
+- Website: https://connieqinyang.com
+- Get in touch: https://pilotlink.com/connie
+- LinkedIn: https://www.linkedin.com/in/connie-qin-yang/
+- Email: contactconnieyang@gmail.com

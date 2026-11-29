@@ -34,3 +34,5 @@ logs/
 .cache/
 .parcel-cache/# Backup images
 assets/images/*-original.png
+.superpowers/
+.claude/
