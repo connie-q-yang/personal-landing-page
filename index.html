@@ -29,7 +29,7 @@
     <meta name="twitter:image" content="https://connieqinyang.com/assets/images/social-preview.jpg">
     <meta name="twitter:image:alt" content="Connie Yang">
 
-    <meta name="theme-color" content="#090b14">
+    <meta name="theme-color" content="#0C0E12">
     <script>
       /* Apply the saved or system theme before first paint to avoid a flash. */
       (function(){try{var t=localStorage.getItem('theme');}catch(e){}
@@ -171,9 +171,10 @@
     </script>
 
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
-    <link rel="preload" href="assets/fonts/satoshi-500.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=14">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap">
+    <link rel="stylesheet" href="assets/css/styles.css?v=16">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -181,7 +182,7 @@
 <canvas id="field" aria-hidden="true"></canvas>
 
 <nav class="glass" aria-label="Primary">
-    <a class="brand" href="#top">Connie Yang</a>
+    <a class="brand" href="#top"><img src="assets/images/connie-headshot.jpg" alt="" width="28" height="28">Connie Yang</a>
     <ul>
         <li><a href="#now">Nth AI</a></li>
         <li><a href="#expertise">Work</a></li>
@@ -198,11 +199,12 @@
 
 <main id="main" class="container">
     <header class="hero" id="top">
+        <div class="hero-wave" aria-hidden="true"><canvas id="heroWave"></canvas></div>
         <div class="hero-copy">
-            <p class="role">Co-founder &amp; CEO, <a href="https://nthai.app" target="_blank" rel="noopener">Nth AI</a></p>
+            <p class="kicker">From first principles to intelligent systems.</p>
             <h1>Connie Yang</h1>
             <p class="rot-line"><span class="sr-only">I build context layers for enterprise AI, agents that actually take action, AI products people pay for, and experiments that measure what matters.</span><span aria-hidden="true">I build <span class="rot" id="rot"><span class="rot-item is-on" data-g="ctx">context layers for enterprise AI</span><span class="rot-item" data-g="agents">agents that actually take action</span><span class="rot-item" data-g="gtm">AI products people pay for</span><span class="rot-item" data-g="evals">experiments that measure the Δ</span></span></span></p>
-            <p class="intro">Former <strong class="ms-inline"><svg class="ms" viewBox="0 0 23 23" aria-hidden="true"><path fill="#f25022" d="M1 1h10v10H1z"/><path fill="#7fba00" d="M12 1h10v10H12z"/><path fill="#00a4ef" d="M1 12h10v10H1z"/><path fill="#ffb900" d="M12 12h10v10H12z"/></svg>Microsoft AI scientist</strong> and early-stage operator. Now co-founder of <strong>Nth AI</strong>.</p>
+            <p class="intro">Co-founder &amp; CEO of <a href="https://nthai.app" target="_blank" rel="noopener">Nth AI</a>. Former <strong class="ms-inline"><svg class="ms" viewBox="0 0 23 23" aria-hidden="true"><path fill="#f25022" d="M1 1h10v10H1z"/><path fill="#7fba00" d="M12 1h10v10H12z"/><path fill="#00a4ef" d="M1 12h10v10H1z"/><path fill="#ffb900" d="M12 12h10v10H12z"/></svg>Microsoft AI scientist</strong> and early-stage operator.</p>
             <div class="cta">
                 <a class="btn primary" href="https://pilotlink.com/connie" target="_blank" rel="noopener">Get in touch</a>
                 <a class="btn ghost" href="https://nthai.app" target="_blank" rel="noopener">What I'm building</a>
@@ -213,18 +215,7 @@
                 <div><b><span class="odo" data-n="2">2</span></b><span>AI patents</span></div>
             </div>
         </div>
-        <div class="portrait" id="portrait">
-            <div class="orbit o1">
-                <span class="arm" style="--a:20deg"><button type="button" class="sat" data-g="ctx" aria-label="Context infrastructure"><span class="sat-i">∩</span></button></span>
-                <span class="arm" style="--a:140deg"><button type="button" class="sat" data-g="agents" aria-label="Agentic AI"><span class="sat-i">λ</span></button></span>
-                <span class="arm" style="--a:260deg"><button type="button" class="sat" data-g="llm" aria-label="LLM infrastructure"><span class="sat-i">∞</span></button></span>
-            </div>
-            <div class="orbit o2">
-                <span class="arm" style="--a:80deg"><button type="button" class="sat" data-g="evals" aria-label="Experimentation"><span class="sat-i">Δ</span></button></span>
-                <span class="arm" style="--a:250deg"><button type="button" class="sat" data-g="gtm" aria-label="Zero to revenue"><span class="sat-i">∫</span></button></span>
-            </div>
-            <img class="face" src="assets/images/connie-headshot.jpg" alt="Connie Yang" width="400" height="400">
-        </div>
+        <p class="hero-eq" role="img" aria-label="The time-dependent Schrödinger equation for a free particle"><i>i</i>ℏ <span class="fr"><span>∂<i>ψ</i></span><span>∂<i>t</i></span></span> = − <span class="fr"><span>ℏ<sup>2</sup></span><span>2<i>m</i></span></span> ∇<sup>2</sup><i>ψ</i></p>
     </header>
 
     <section id="now">
@@ -434,6 +425,7 @@
     <footer><span>© 2026 Connie Yang, San Francisco</span><span>Made with coffee and a little matrix theory.</span></footer>
 </main>
 
-<script src="assets/js/main.js?v=13"></script>
+<script src="assets/js/wave-field.js?v=4"></script>
+<script src="assets/js/main.js?v=14"></script>
 </body>
 </html>

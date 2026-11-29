@@ -3,10 +3,16 @@
 (()=>{
   const root=document.documentElement,btn=document.getElementById('themeToggle'),meta=document.querySelector('meta[name="theme-color"]');
   const apply=t=>{root.setAttribute('data-theme',t);btn.setAttribute('aria-label',t==='light'?'Switch to dark mode':'Switch to light mode');
-    meta.setAttribute('content',t==='light'?'#f5f6fa':'#090b14');document.dispatchEvent(new Event('themechange'))};
+    meta.setAttribute('content',t==='light'?'#F4F5F7':'#0C0E12');document.dispatchEvent(new Event('themechange'))};
   apply(root.getAttribute('data-theme')||'dark');
   btn.addEventListener('click',()=>{const t=root.getAttribute('data-theme')==='light'?'dark':'light';apply(t);try{localStorage.setItem('theme',t)}catch(e){}});
   matchMedia('(prefers-color-scheme: light)').addEventListener('change',e=>{let saved=null;try{saved=localStorage.getItem('theme')}catch(_){}if(!saved)apply(e.matches?'light':'dark')});
+})();
+/* hero: Schrödinger wave field (assets/js/wave-field.js), themed with the page */
+(()=>{const c=document.getElementById('heroWave');if(!c||!window.WaveField)return;
+  const wf=WaveField.mount(c,{theme:document.documentElement.getAttribute('data-theme')==='light'?'light':'dark',observe:document.getElementById('top')});
+  document.addEventListener('themechange',()=>wf.setTheme(document.documentElement.getAttribute('data-theme')==='light'?'light':'dark'));
+  addEventListener('pagehide',e=>{if(!e.persisted)wf.destroy()});
 })();
 /* lite YouTube embed: load the player only on click */
 document.getElementById('vid').addEventListener('click',function(){
