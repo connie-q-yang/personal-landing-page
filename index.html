@@ -173,7 +173,7 @@
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <link rel="preload" href="assets/fonts/satoshi-500.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=8">
+    <link rel="stylesheet" href="assets/css/styles.css?v=14">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -198,22 +198,32 @@
 
 <main id="main" class="container">
     <header class="hero" id="top">
-        <div>
+        <div class="hero-copy">
             <p class="role">Co-founder &amp; CEO, <a href="https://nthai.app" target="_blank" rel="noopener">Nth AI</a></p>
             <h1>Connie Yang</h1>
-            <p class="intro">I build AI that understands how a business actually works. Former <strong class="ms-inline"><svg class="ms" viewBox="0 0 23 23" aria-hidden="true"><path fill="#f25022" d="M1 1h10v10H1z"/><path fill="#7fba00" d="M12 1h10v10H12z"/><path fill="#00a4ef" d="M1 12h10v10H1z"/><path fill="#ffb900" d="M12 12h10v10H12z"/></svg>Microsoft AI scientist</strong>, early-stage startup operator, and now founder of <strong>Nth AI</strong>, where we turn plain English into the context layer enterprise AI runs on.</p>
+            <p class="rot-line"><span class="sr-only">I build context layers for enterprise AI, agents that actually take action, AI products people pay for, and experiments that measure what matters.</span><span aria-hidden="true">I build <span class="rot" id="rot"><span class="rot-item is-on" data-g="ctx">context layers for enterprise AI</span><span class="rot-item" data-g="agents">agents that actually take action</span><span class="rot-item" data-g="gtm">AI products people pay for</span><span class="rot-item" data-g="evals">experiments that measure the Δ</span></span></span></p>
+            <p class="intro">Former <strong class="ms-inline"><svg class="ms" viewBox="0 0 23 23" aria-hidden="true"><path fill="#f25022" d="M1 1h10v10H1z"/><path fill="#7fba00" d="M12 1h10v10H12z"/><path fill="#00a4ef" d="M1 12h10v10H1z"/><path fill="#ffb900" d="M12 12h10v10H12z"/></svg>Microsoft AI scientist</strong> and early-stage operator. Now co-founder of <strong>Nth AI</strong>.</p>
             <div class="cta">
                 <a class="btn primary" href="https://pilotlink.com/connie" target="_blank" rel="noopener">Get in touch</a>
                 <a class="btn ghost" href="https://nthai.app" target="_blank" rel="noopener">What I'm building</a>
             </div>
             <div class="stats">
-                <div><b>12+ yrs</b><span>in applied AI &amp; ML</span></div>
-                <div><b>$10M</b><span>P&amp;L practice led</span></div>
-                <div><b>2</b><span>AI patents</span></div>
+                <div><b><span class="odo" data-n="12">12</span>+ yrs</b><span>in applied AI &amp; ML</span></div>
+                <div><b>$<span class="odo" data-n="10">10</span>M</b><span>P&amp;L practice led</span></div>
+                <div><b><span class="odo" data-n="2">2</span></b><span>AI patents</span></div>
             </div>
         </div>
-        <div class="portrait">
-            <div class="frame"><img src="assets/images/connie-headshot.jpg" alt="Connie Yang" width="400" height="400"></div>
+        <div class="portrait" id="portrait">
+            <div class="orbit o1">
+                <span class="arm" style="--a:20deg"><button type="button" class="sat" data-g="ctx" aria-label="Context infrastructure"><span class="sat-i">∩</span></button></span>
+                <span class="arm" style="--a:140deg"><button type="button" class="sat" data-g="agents" aria-label="Agentic AI"><span class="sat-i">λ</span></button></span>
+                <span class="arm" style="--a:260deg"><button type="button" class="sat" data-g="llm" aria-label="LLM infrastructure"><span class="sat-i">∞</span></button></span>
+            </div>
+            <div class="orbit o2">
+                <span class="arm" style="--a:80deg"><button type="button" class="sat" data-g="evals" aria-label="Experimentation"><span class="sat-i">Δ</span></button></span>
+                <span class="arm" style="--a:250deg"><button type="button" class="sat" data-g="gtm" aria-label="Zero to revenue"><span class="sat-i">∫</span></button></span>
+            </div>
+            <img class="face" src="assets/images/connie-headshot.jpg" alt="Connie Yang" width="400" height="400">
         </div>
     </header>
 
@@ -227,16 +237,21 @@
                     <a class="btn primary" href="https://nthai.app" target="_blank" rel="noopener">Visit nthai.app</a>
                 </div>
             </div>
-            <figure class="recon" id="recon">
-                <figcaption class="recon-q">"What was Q3 revenue?"</figcaption>
-                <dl>
-                    <div class="r src"><dt>ERP</dt><dd>$48.2M</dd></div>
-                    <div class="r src"><dt>CRM</dt><dd>$51.0M</dd></div>
-                    <div class="r src"><dt>Board deck</dt><dd>$46.7M</dd></div>
-                    <div class="r out"><dt>Nexus, one governed answer<small>net revenue = bookings − refunds − credits issued before close</small></dt><dd>$47.9M</dd></div>
+            <div class="ask" id="ask">
+                <div class="ask-bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="ask-q" id="askQ">What was Q3 revenue?</span><span class="caret" aria-hidden="true"></span></div>
+                <dl class="ask-rows" id="askRows">
+                    <div class="r in"><dt>ERP</dt><dd>$48.2M</dd></div>
+                    <div class="r in"><dt>CRM</dt><dd>$51.0M</dd></div>
+                    <div class="r in"><dt>Board deck</dt><dd>$46.7M</dd></div>
                 </dl>
+                <div class="ask-out"><div><b>Nexus, one governed answer</b><small id="askRule">net revenue = bookings − refunds − credits issued before close</small></div><span class="ask-a" id="askA">$47.9M</span></div>
+                <div class="ask-chips" role="group" aria-label="Try an example question">
+                    <button type="button" class="tag" data-s="0" aria-pressed="true">Q3 revenue</button>
+                    <button type="button" class="tag" data-s="1" aria-pressed="false">Active customers</button>
+                    <button type="button" class="tag" data-s="2" aria-pressed="false">Late shipments</button>
+                </div>
                 <p class="recon-foot"><span>Illustrative. Three answers, one solution.</span><span class="partner"><svg class="ms" viewBox="0 0 23 23" aria-hidden="true"><path fill="#f25022" d="M1 1h10v10H1z"/><path fill="#7fba00" d="M12 1h10v10H12z"/><path fill="#00a4ef" d="M1 12h10v10H1z"/><path fill="#ffb900" d="M12 12h10v10H12z"/></svg>Microsoft FY27 AI Native partner</span></p>
-            </figure>
+            </div>
         </div>
     </section>
 
@@ -312,21 +327,26 @@
 
     <section id="research">
         <div class="sec-head"><h2>Patents, research &amp; boards</h2></div>
-        <div class="tally glass" id="tally">
-            <div class="tally-col">
-                <div class="tally-n" data-n="2" aria-label="2"><span class="roll" aria-hidden="true">0123456789012</span></div>
-                <p class="tally-label">Patents, first author</p>
-                <ul><li><a href="https://patents.google.com/patent/EP4158481A1" target="_blank" rel="noopener"><span>Feature deployment readiness prediction</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><small>European patent</small></li><li><a href="https://patents.google.com/patent/US20230205659A1" target="_blank" rel="noopener"><span>Propensity score matching for unsampled devices</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><small>US patent application</small></li></ul>
+        <div class="deck" id="deck">
+            <div class="deck-stack" id="deckStack" aria-roledescription="carousel" aria-label="Patents, research and boards">
+                <a class="card" data-g="ctx" href="https://patents.google.com/patent/EP4158481A1" target="_blank" rel="noopener"><span class="card-wm" aria-hidden="true">⊢</span><span class="card-kind"><span class="card-sym" aria-hidden="true">⊢</span>Patent</span><span class="card-t">Feature deployment readiness prediction</span><span class="card-m">European patent EP4158481, first author</span><span class="card-go">Read on Google Patents<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+                <a class="card" data-g="ctx" href="https://patents.google.com/patent/US20230205659A1" target="_blank" rel="noopener"><span class="card-wm" aria-hidden="true">⊢</span><span class="card-kind"><span class="card-sym" aria-hidden="true">⊢</span>Patent</span><span class="card-t">Propensity score matching for unsampled computing devices</span><span class="card-m">US patent application US20230205659, first author</span><span class="card-go">Read on Google Patents<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+                <a class="card" data-g="agents" href="https://ieeexplore.ieee.org/document/8906676" target="_blank" rel="noopener"><span class="card-wm" aria-hidden="true">∴</span><span class="card-kind"><span class="card-sym" aria-hidden="true">∴</span>Research</span><span class="card-t">Qualitative analysis vs. automated NLP in digital trials</span><span class="card-m">IEEE publication</span><span class="card-go">Read on IEEE Xplore<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+                <a class="card" data-g="gtm" href="https://www.washington.edu/datasciencemasters/industry-advisory-board/" target="_blank" rel="noopener"><span class="card-wm" aria-hidden="true">⊕</span><span class="card-kind"><span class="card-sym" aria-hidden="true">⊕</span>Board</span><span class="card-t">Industry Advisory Board, MS in Data Science</span><span class="card-m">University of Washington</span><span class="card-go">See the board<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
             </div>
-            <div class="tally-col">
-                <div class="tally-n" data-n="1" aria-label="1"><span class="roll" aria-hidden="true">0123456789012</span></div>
-                <p class="tally-label">Research paper</p>
-                <ul><li><a href="https://ieeexplore.ieee.org/document/8906676" target="_blank" rel="noopener"><span>Qualitative analysis vs. automated NLP</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><small>IEEE</small></li></ul>
-            </div>
-            <div class="tally-col">
-                <div class="tally-n" data-n="1" aria-label="1"><span class="roll" aria-hidden="true">0123456789012</span></div>
-                <p class="tally-label">Advisory board</p>
-                <ul><li><a href="https://www.washington.edu/datasciencemasters/industry-advisory-board/" target="_blank" rel="noopener"><span>MS in Data Science</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><small>University of Washington</small></li></ul>
+            <div class="deck-side">
+                <ol class="deck-ix" id="deckIx">
+                    <li><button type="button" data-g="ctx" data-i="0"><span class="ix-sym" aria-hidden="true">⊢</span><span>Feature deployment readiness prediction</span></button></li>
+                    <li><button type="button" data-g="ctx" data-i="1"><span class="ix-sym" aria-hidden="true">⊢</span><span>Propensity score matching for unsampled computing devices</span></button></li>
+                    <li><button type="button" data-g="agents" data-i="2"><span class="ix-sym" aria-hidden="true">∴</span><span>Qualitative analysis vs. automated NLP in digital trials</span></button></li>
+                    <li><button type="button" data-g="gtm" data-i="3"><span class="ix-sym" aria-hidden="true">⊕</span><span>Industry Advisory Board, MS in Data Science</span></button></li>
+                </ol>
+                <div class="deck-ctl">
+                    <button type="button" id="deckPrev" aria-label="Previous card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18 9 12l6-6"/></svg></button>
+                    <span class="deck-n" aria-live="polite"><b id="deckNum">1</b> / 4</span>
+                    <button type="button" id="deckNext" aria-label="Next card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+                    <span class="deck-bar" aria-hidden="true"><i id="deckBar"></i></span>
+                </div>
             </div>
         </div>
     </section>
@@ -414,6 +434,6 @@
     <footer><span>© 2026 Connie Yang, San Francisco</span><span>Made with coffee and a little matrix theory.</span></footer>
 </main>
 
-<script src="assets/js/main.js?v=9"></script>
+<script src="assets/js/main.js?v=13"></script>
 </body>
 </html>
