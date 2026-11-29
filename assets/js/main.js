@@ -13,6 +13,11 @@ document.getElementById('vid').addEventListener('click',function(){
   this.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/c6j6rxxjkP4?autoplay=1&rel=0" title="Putting AI Agents to Work | Nth AI Executive Fireside at Microsoft Ignite 2026" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
   this.style.cursor='default';
 },{once:true});
+/* Nth AI example: conflicting numbers resolve into one governed answer, once, when scrolled into view */
+(()=>{const r=document.getElementById('recon');if(!r||matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+  r.classList.add('pending');
+  const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){setTimeout(()=>{r.classList.remove('pending');r.classList.add('resolved')},500);io.disconnect()}},{threshold:.6});io.observe(r);
+})();
 /* media filter */
 document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
