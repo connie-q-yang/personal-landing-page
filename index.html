@@ -165,52 +165,6 @@
       "about": {
         "@id": "https://connieqinyang.com/#connie"
       }
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://connieqinyang.com/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Who is Connie Yang?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Connie Yang is the co-founder and CEO of Nth AI, based in San Francisco. She has spent more than 12 years in applied AI and machine learning: as an AI scientist at Microsoft, in early roles at venture-backed startups, and building and leading machine learning teams, including a practice with a $10M P&L at 3Cloud. She is first author on two applied machine learning patents and studied mathematics at Carnegie Mellon University."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is Nth AI?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Nth AI is the company Connie Yang co-founded. Its product, Nexus, turns a plain-English request into the context layer enterprise AI needs: connected data, a governed semantic model, and a knowledge graph, built and run inside the cloud a company already uses. Nth AI was selected for Microsoft's FY27 Managed Partner Portfolio as an AI Native partner."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What did Connie Yang do at Microsoft?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "At Microsoft, Connie Yang was a data scientist on the Core Data Science team. She built A/B experimentation and causal inference pipelines, developed models with more than $150M in revenue impact across Windows, Xbox and HoloLens, filed two patents, and founded Microsoft's Women in Data Science community, which grew to more than 1,000 members."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where did Connie Yang go to school?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Connie Yang earned a B.S. in Computational and Applied Mathematics from Carnegie Mellon University, where she was on the accelerated PhD track in discrete mathematics before leaving to join Microsoft. Carnegie Mellon later featured her as a distinguished alumna."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How can I contact Connie Yang?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You can reach Connie Yang at pilotlink.com/connie, email her at contactconnieyang@gmail.com, or connect with her on LinkedIn. For Nth AI product walkthroughs, visit nthai.app."
-          }
-        }
-      ]
     }
   ]
 }
@@ -219,7 +173,7 @@
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <link rel="preload" href="assets/fonts/satoshi-500.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/styles.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -234,7 +188,6 @@
         <li><a href="#media">Media</a></li>
         <li><a href="#research">Research</a></li>
         <li><a href="#experience">Experience</a></li>
-        <li><a href="#about">About</a></li>
     </ul>
     <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
         <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
@@ -267,7 +220,7 @@
     <section id="now">
         <div class="now glass">
             <div>
-                <span class="tag">Now building</span>
+                <span class="tag">Now solving for <i>n</i></span>
                 <h2 class="now-title">Nth AI: build the context your enterprise AI needs, simply by asking.</h2>
                 <p>Enterprise AI fails when systems disagree. Revenue means one thing in the ERP, another in the CRM, and a third in the board deck. I spent a decade watching this quietly break AI projects from the inside. Nexus is the product I wished existed.</p>
                 <p>Nexus does it from a plain-English request: it connects the data, builds the semantic model and governed knowledge graph, and runs inside the cloud a company already uses.</p>
@@ -284,39 +237,51 @@
                     <div class="r src"><dt>Board deck</dt><dd>$46.7M</dd></div>
                     <div class="r out"><dt>Nexus, one governed answer<small>net revenue = bookings − refunds − credits issued before close</small></dt><dd>$47.9M</dd></div>
                 </dl>
-                <p class="recon-foot"><span>Illustrative numbers</span><span class="partner"><svg class="ms" viewBox="0 0 23 23" aria-hidden="true"><path fill="#f25022" d="M1 1h10v10H1z"/><path fill="#7fba00" d="M12 1h10v10H12z"/><path fill="#00a4ef" d="M1 12h10v10H1z"/><path fill="#ffb900" d="M12 12h10v10H12z"/></svg>Microsoft FY27 AI Native partner</span></p>
+                <p class="recon-foot"><span>Illustrative numbers. Three answers, one solution.</span><span class="partner"><svg class="ms" viewBox="0 0 23 23" aria-hidden="true"><path fill="#f25022" d="M1 1h10v10H1z"/><path fill="#7fba00" d="M12 1h10v10H12z"/><path fill="#00a4ef" d="M1 12h10v10H1z"/><path fill="#ffb900" d="M12 12h10v10H12z"/></svg>Microsoft FY27 AI Native partner</span></p>
             </figure>
         </div>
     </section>
 
     <section id="expertise">
-        <div class="sec-head"><h2>What I build</h2><p>Twelve years turning research into products people pay for.</p></div>
-        <div class="grid">
-            <article class="card glass wide">
+        <div class="sec-head"><h2>What I build</h2><p>The sum of twelve years: research turned into products people pay for.</p></div>
+        <div class="ix glass">
+            <div class="ix-list" role="tablist" aria-label="What I build">
+                <button class="ix-tab" role="tab" id="tab-ctx" aria-controls="panel-ctx" aria-selected="true" tabindex="0"><span class="ix-sym" aria-hidden="true">∩</span><span class="ix-name">Context infrastructure for AI</span></button>
+                <button class="ix-tab" role="tab" id="tab-agents" aria-controls="panel-agents" aria-selected="false" tabindex="-1"><span class="ix-sym" aria-hidden="true">λ</span><span class="ix-name">Agentic AI products</span></button>
+                <button class="ix-tab" role="tab" id="tab-llm" aria-controls="panel-llm" aria-selected="false" tabindex="-1"><span class="ix-sym" aria-hidden="true">∞</span><span class="ix-name">LLM infrastructure</span></button>
+                <button class="ix-tab" role="tab" id="tab-evals" aria-controls="panel-evals" aria-selected="false" tabindex="-1"><span class="ix-sym" aria-hidden="true">Δ</span><span class="ix-name">Experimentation &amp; evals</span></button>
+                <button class="ix-tab" role="tab" id="tab-gtm" aria-controls="panel-gtm" aria-selected="false" tabindex="-1"><span class="ix-sym" aria-hidden="true">∫</span><span class="ix-name">Zero to enterprise revenue</span></button>
+            </div>
+            <div class="ix-panel" role="tabpanel" id="panel-ctx" aria-labelledby="tab-ctx">
+                <span class="ix-big" aria-hidden="true">∩</span>
                 <h3>Context infrastructure for AI</h3>
-                <p>The layer AI needs to give answers a business can trust: semantic models, ontologies and knowledge graphs, generated from plain English.</p>
-                <div class="chips"><span>Microsoft Fabric</span><span>Azure</span><span>Semantic models</span><span>Knowledge graphs</span><span>MCP</span></div>
-            </article>
-            <article class="card glass">
+                <p>The layer AI needs to give answers a business can trust: semantic models, ontologies and knowledge graphs, generated from plain English. It's what I'm building at Nth AI.</p>
+                <p class="ix-aside">Intersect every system and what's left is the truth.</p>
+            </div>
+            <div class="ix-panel" role="tabpanel" id="panel-agents" aria-labelledby="tab-agents" hidden>
+                <span class="ix-big" aria-hidden="true">λ</span>
                 <h3>Agentic AI products</h3>
-                <p>Agents that take real actions inside the systems companies already run.</p>
-                <div class="chips"><span>LangChain</span><span>AutoGen</span><span>Semantic Kernel</span></div>
-            </article>
-            <article class="card glass">
+                <p>Agents that take real actions inside the systems companies already run, grounded in governed context so they don't have to guess.</p>
+                <p class="ix-aside">A function is only as good as its inputs.</p>
+            </div>
+            <div class="ix-panel" role="tabpanel" id="panel-llm" aria-labelledby="tab-llm" hidden>
+                <span class="ix-big" aria-hidden="true">∞</span>
                 <h3>LLM infrastructure</h3>
-                <p>Inference, retrieval and guardrails that hold up in production.</p>
-                <div class="chips"><span>Azure</span><span>GCP</span><span>AWS</span></div>
-            </article>
-            <article class="card glass">
+                <p>Inference, retrieval and guardrails that hold up in production across Azure, GCP and AWS.</p>
+                <p class="ix-aside">Built to scale without diverging.</p>
+            </div>
+            <div class="ix-panel" role="tabpanel" id="panel-evals" aria-labelledby="tab-evals" hidden>
+                <span class="ix-big" aria-hidden="true">Δ</span>
                 <h3>Experimentation &amp; evals</h3>
-                <p>Measuring what actually moves a product, from A/B tests at Microsoft scale to evals for LLM systems.</p>
-                <div class="chips"><span>A/B testing</span><span>Causal inference</span><span>LLM evals</span></div>
-            </article>
-            <article class="card glass">
+                <p>Measuring what actually moves a product, from client-side A/B tests at Microsoft scale to evals for LLM systems. Both of my patents came out of this work.</p>
+                <p class="ix-aside">If you can't measure the Δ, it didn't happen.</p>
+            </div>
+            <div class="ix-panel" role="tabpanel" id="panel-gtm" aria-labelledby="tab-gtm" hidden>
+                <span class="ix-big" aria-hidden="true">∫</span>
                 <h3>Zero to enterprise revenue</h3>
-                <p>Taking a product from first demo to signed enterprise deals: pricing, procurement and hyperscaler co-sell.</p>
-                <div class="chips"><span>Pricing</span><span>Marketplace</span><span>Co-sell</span></div>
-            </article>
+                <p>Taking a product from first demo to signed enterprise deals: pricing, procurement, marketplace listings and hyperscaler co-sell.</p>
+                <p class="ix-aside">Revenue is just the area under the curve.</p>
+            </div>
         </div>
     </section>
 
@@ -358,56 +323,30 @@
     </section>
 
     <section id="research">
-        <div class="sec-head"><h2>Patents, research &amp; boards</h2><p>First author on two applied ML patents.</p></div>
-        <div class="two">
-            <article class="pub glass"><small>European patent, first author</small><h3>Feature deployment readiness prediction</h3><p>Predicts deployment success and flags likely failures before production release.</p></article>
-            <article class="pub glass"><small>US patent, first author</small><h3>Propensity score matching for unsampled computing devices</h3><p>Causal inference to estimate metrics for devices that were never sampled.</p></article>
-            <article class="pub glass"><small>IEEE publication</small><h3>Inductive qualitative analysis vs. automated NLP</h3><p>Comparing insights from feedback in digital randomized controlled trials.</p></article>
-            <article class="pub glass"><small>Industry advisory board</small><h3>University of Washington, MS in Data Science</h3><p>Advising the program on industry needs in data science and AI.</p></article>
-        </div>
+        <div class="sec-head"><h2>Patents, research &amp; boards</h2><p>First author on two applied ML patents. Proofs below.</p></div>
+        <ol class="refs glass">
+            <li><a href="https://patents.google.com/patent/EP4158481A1" target="_blank" rel="noopener"><span class="ref-n">[1]</span><span class="ref-body"><span class="ref-t">Feature deployment readiness prediction</span><span class="ref-m">European patent EP4158481, first author</span></span><svg class="ref-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+            <li><a href="https://patents.google.com/patent/US20230205659A1" target="_blank" rel="noopener"><span class="ref-n">[2]</span><span class="ref-body"><span class="ref-t">Using propensity score matching to determine metrics for unsampled computing devices</span><span class="ref-m">US patent application US20230205659, first author</span></span><svg class="ref-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+            <li><a href="https://ieeexplore.ieee.org/document/8906676" target="_blank" rel="noopener"><span class="ref-n">[3]</span><span class="ref-body"><span class="ref-t">Comparing insights from inductive qualitative analysis versus automated NLP algorithms</span><span class="ref-m">IEEE publication</span></span><svg class="ref-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+            <li><a href="https://www.washington.edu/datasciencemasters/industry-advisory-board/" target="_blank" rel="noopener"><span class="ref-n">[4]</span><span class="ref-body"><span class="ref-t">Industry Advisory Board, MS in Data Science</span><span class="ref-m">University of Washington</span></span><svg class="ref-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+        </ol>
     </section>
 
     <section id="experience">
-        <div class="sec-head"><h2>Experience</h2><p>From research, to early-stage startups, to founding Nth AI.</p></div>
+        <div class="sec-head"><h2>Experience</h2><p>Monotonically increasing since 2013.</p></div>
         <div class="xp glass">
             <div class="row current"><span class="when">2026 – now</span><div><h3>Nth AI <span>Co-founder &amp; CEO</span></h3><p>Building Nexus: natural language to governed enterprise context, in the customer's own cloud.</p></div><span class="where">San Francisco</span></div>
             <div class="row"><span class="when">2025 – 2026</span><div><h3>3Cloud <span>Director of ML &amp; AI</span></h3><p>Led a large ML, data science and AI practice with a $10M P&amp;L.</p></div><span class="where">San Francisco</span></div>
             <div class="row"><span class="when">2023 – 2025</span><div><h3>DesignMind <span>VP of ML &amp; AI</span></h3><p>Built the generative AI and ML team from scratch and nearly doubled a flagship account.</p></div><span class="where">San Francisco</span></div>
             <div class="row"><span class="when">2022 – 2023</span><div><h3>Passes <span>First employee, Head of Operations</span></h3><p>First hire at pre-seed. Built the founding team and hit $700K+ GMV in the first three months.</p></div><span class="where">Miami</span></div>
             <div class="row"><span class="when">2021 – 2022</span><div><h3>Pallet <span>Lead Data Scientist</span></h3><p>Shipped the core ML pipeline at a seed-stage startup: 10x labeling throughput at half the cost.</p></div><span class="where">New York</span></div>
-            <div class="row"><span class="when">2017 – 2021</span><div><h3 class="ms-inline"><svg class="ms" viewBox="0 0 23 23" aria-hidden="true"><path fill="#f25022" d="M1 1h10v10H1z"/><path fill="#7fba00" d="M12 1h10v10H12z"/><path fill="#00a4ef" d="M1 12h10v10H1z"/><path fill="#ffb900" d="M12 12h10v10H12z"/></svg>Microsoft <span>Data Scientist</span></h3><p>One of the early applied AI scientists. Shipped models behind $150M+ in revenue across Windows, Xbox and HoloLens; two patents; founded Women in Data Science.</p></div><span class="where">Redmond</span></div>
-            <div class="row"><span class="when">2013 – 2017</span><div><h3>Carnegie Mellon <span>B.S. Computational &amp; Applied Mathematics</span></h3><p>Accelerated PhD track in discrete math; left to join Microsoft.</p></div><span class="where">Pittsburgh</span></div>
-        </div>
-    </section>
-
-    <section id="about">
-        <div class="sec-head"><h2>About Connie</h2><p>Quick answers for anyone looking me up.</p></div>
-        <div class="faq glass">
-            <details>
-                <summary><h3>Who is Connie Yang?</h3></summary>
-                <p>Connie Yang is the co-founder and CEO of Nth AI, based in San Francisco. She has spent more than 12 years in applied AI and machine learning: as an AI scientist at Microsoft, in early roles at venture-backed startups, and building and leading machine learning teams, including a practice with a $10M P&amp;L at 3Cloud. She is first author on two applied machine learning patents and studied mathematics at Carnegie Mellon University.</p>
-            </details>
-            <details>
-                <summary><h3>What is Nth AI?</h3></summary>
-                <p>Nth AI is the company Connie Yang co-founded. Its product, Nexus, turns a plain-English request into the context layer enterprise AI needs: connected data, a governed semantic model, and a knowledge graph, built and run inside the cloud a company already uses. Nth AI was selected for Microsoft's FY27 Managed Partner Portfolio as an AI Native partner.</p>
-            </details>
-            <details>
-                <summary><h3>What did Connie Yang do at Microsoft?</h3></summary>
-                <p>At Microsoft, Connie Yang was a data scientist on the Core Data Science team. She built A/B experimentation and causal inference pipelines, developed models with more than $150M in revenue impact across Windows, Xbox and HoloLens, filed two patents, and founded Microsoft's Women in Data Science community, which grew to more than 1,000 members.</p>
-            </details>
-            <details>
-                <summary><h3>Where did Connie Yang go to school?</h3></summary>
-                <p>Connie Yang earned a B.S. in Computational and Applied Mathematics from Carnegie Mellon University, where she was on the accelerated PhD track in discrete mathematics before leaving to join Microsoft. Carnegie Mellon later featured her as a distinguished alumna.</p>
-            </details>
-            <details>
-                <summary><h3>How can I contact Connie Yang?</h3></summary>
-                <p>You can email Connie Yang at <a href="mailto:contactconnieyang@gmail.com">contactconnieyang@gmail.com</a> or connect with her on <a href="https://www.linkedin.com/in/connie-qin-yang/" target="_blank" rel="noopener">LinkedIn</a>. For Nth AI product walkthroughs, visit <a href="https://nthai.app" target="_blank" rel="noopener">nthai.app</a>.</p>
-            </details>
+            <div class="row"><span class="when">2016 – 2021</span><div><h3>Microsoft <span>Data Scientist</span></h3><p>One of the early applied AI scientists. Shipped models behind $150M+ in revenue across Windows, Xbox and HoloLens; two patents; founded Women in Data Science.</p></div><span class="where">Redmond</span></div>
+            <div class="row"><span class="when">2013 – 2016</span><div><h3>Carnegie Mellon <span>B.S. Computational &amp; Applied Mathematics</span></h3><p>Accelerated PhD track in discrete math; left to join Microsoft.</p></div><span class="where">Pittsburgh</span></div>
         </div>
     </section>
 
     <section id="contact" class="contact glass">
-        <h2>Let's talk</h2>
+        <h2>Let's find our common denominator</h2>
         <p>Investors, enterprise leaders, and anyone working on making AI useful inside real companies: I'd love to hear from you.</p>
         <div class="cta">
             <a class="btn primary" href="https://pilotlink.com/connie" target="_blank" rel="noopener">Get in touch</a>
@@ -416,9 +355,9 @@
         </div>
     </section>
 
-    <footer><span>© 2026 Connie Yang</span><span>San Francisco</span></footer>
+    <footer><span>© 2026 Connie Yang, San Francisco</span><span>Made with coffee and a little calculus. ∎</span></footer>
 </main>
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=4"></script>
 </body>
 </html>
