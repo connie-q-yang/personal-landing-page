@@ -13,6 +13,14 @@
   const wf=WaveField.mount(c,{theme:document.documentElement.getAttribute('data-theme')==='light'?'light':'dark',observe:document.getElementById('top')});
   document.addEventListener('themechange',()=>wf.setTheme(document.documentElement.getAttribute('data-theme')==='light'?'light':'dark'));
   addEventListener('pagehide',e=>{if(!e.persisted)wf.destroy()});
+  /* the equation is a signature: it lights up only while the pointer is over the waves (right of the copy, near the band) */
+  const hero=document.getElementById('top'),copy=hero.querySelector('.hero-copy'),eq=hero.querySelector('.hero-eq');
+  const over=(x,y)=>{const h=hero.getBoundingClientRect(),c=copy.getBoundingClientRect();if(y<h.top||y>h.bottom)return false;
+    return innerWidth<760?y>c.bottom-40:x>c.right+24&&y>h.top+h.height*.22&&y<h.top+h.height*.92};
+  const lite=on=>eq&&eq.classList.toggle('lit',on);
+  hero.addEventListener('pointermove',e=>lite(over(e.clientX,e.clientY)),{passive:true});
+  hero.addEventListener('pointerdown',e=>lite(over(e.clientX,e.clientY)),{passive:true});
+  hero.addEventListener('pointerleave',()=>lite(false));
 })();
 /* lite YouTube embed: load the player only on click */
 document.getElementById('vid').addEventListener('click',function(){

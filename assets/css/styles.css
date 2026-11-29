@@ -80,7 +80,8 @@ h2{font-weight:500;font-size:44px;line-height:1.05;letter-spacing:-.035em;margin
 .hero-wave::after{content:"";position:absolute;inset:0;background:radial-gradient(48% 62% at 104% 58%,var(--hero-glow),transparent 70%)}
 .hero-wave canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .kicker{margin:0;font-size:15px;font-weight:400;letter-spacing:.01em;color:var(--steel)}
-.hero-eq{position:absolute;right:0;bottom:34px;margin:0;line-height:1;font-size:13.5px;font-weight:300;color:var(--steel);opacity:.75;letter-spacing:.02em;font-variant-numeric:lining-nums;white-space:nowrap}
+.hero-eq{position:absolute;right:0;bottom:34px;margin:0;line-height:1;font-size:13.5px;font-weight:300;color:var(--steel);opacity:.1;letter-spacing:.02em;font-variant-numeric:lining-nums;white-space:nowrap;transition:opacity .9s ease,color .9s ease,text-shadow .9s ease}
+.hero-eq.lit{opacity:1;color:var(--silver);text-shadow:0 0 18px color-mix(in srgb,var(--silver) 35%,transparent)}
 .hero-eq i{font-family:'Times New Roman',Times,serif;font-size:1.12em;letter-spacing:0}
 .hero-eq sup{font-size:.62em;line-height:0;vertical-align:.6em;margin-left:.05em}
 .fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 .35em;line-height:1.15;font-size:.86em}
