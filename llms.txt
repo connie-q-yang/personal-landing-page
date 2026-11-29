@@ -10,8 +10,8 @@
 
 ## Career
 
-- 3Cloud, Director of Machine Learning and AI (2025 to 2026): led a large ML, data science and AI practice with a $10M P&L.
-- DesignMind, VP of Machine Learning and AI (2023 to 2025): built the generative AI and ML team from scratch.
+- 3Cloud, Director of Machine Learning and AI (2025 to 2026): joined through 3Cloud's acquisition of DesignMind; led a large ML, data science and AI practice with a $10M P&L.
+- DesignMind, VP of Machine Learning and AI (2023 to 2025): built the generative AI and ML team from scratch. DesignMind was acquired by 3Cloud in 2025.
 - Passes, first employee and Head of Operations (2022 to 2023): built the founding team; $700K+ GMV in the first three months.
 - Pallet, Lead Data Scientist (2021 to 2022): shipped a transformer classification pipeline with 10x labeling throughput.
 - Microsoft, Data Scientist, Core Data Science (2016 to 2021): experimentation and causal inference; $150M+ revenue impact across Windows, Xbox and HoloLens; two patents; founded Microsoft's Women in Data Science community (1,000+ members).

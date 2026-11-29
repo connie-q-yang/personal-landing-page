@@ -18,18 +18,26 @@ document.getElementById('vid').addEventListener('click',function(){
   r.classList.add('pending');
   const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){setTimeout(()=>{r.classList.remove('pending');r.classList.add('resolved')},500);io.disconnect()}},{threshold:.6});io.observe(r);
 })();
-/* "What I build" index: accessible tabs, switch on click, arrow keys, or hover */
-(()=>{const tabs=[...document.querySelectorAll('.ix-tab')];if(!tabs.length)return;
-  const select=t=>{tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on})};
-  const hover=matchMedia('(hover: hover)').matches;
-  tabs.forEach((t,i)=>{
-    t.addEventListener('click',()=>select(t));
-    if(hover)t.addEventListener('mouseenter',()=>{if(t.getAttribute('aria-selected')!=='true')select(t)});
-    t.addEventListener('keydown',e=>{const k={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];
-      if(k){e.preventDefault();const n=tabs[(i+k+tabs.length)%tabs.length];select(n);n.focus()}
-      if(e.key==='Home'){e.preventDefault();select(tabs[0]);tabs[0].focus()}
-      if(e.key==='End'){e.preventDefault();const l=tabs[tabs.length-1];select(l);l.focus()}});
-  });
+/* "What I build" set: hovering, focusing or tapping a tag lights up its group and explains it below */
+(()=>{const set=document.getElementById('set');if(!set)return;
+  const tags=[...set.querySelectorAll('.tag')],cap=document.getElementById('setCapText'),idle=cap.textContent;let active=null;
+  const on=g=>{active=g;const m=set.querySelector('.tag-main[data-g="'+g+'"]');set.classList.add('dim');
+    tags.forEach(t=>{const lit=t.dataset.g===g;t.classList.toggle('lit',lit);t.setAttribute('aria-pressed',lit)});
+    const name=[...m.childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent).join('').trim();
+    cap.innerHTML='<b>'+name+'.</b> '+m.dataset.desc};
+  const off=()=>{active=null;set.classList.remove('dim');tags.forEach(t=>{t.classList.remove('lit');t.setAttribute('aria-pressed','false')});cap.textContent=idle};
+  tags.forEach(t=>{t.setAttribute('aria-pressed','false');
+    t.addEventListener('mouseenter',()=>on(t.dataset.g));t.addEventListener('focus',()=>on(t.dataset.g));
+    t.addEventListener('click',()=>{active===t.dataset.g&&matchMedia('(hover: none)').matches?off():on(t.dataset.g)})});
+  set.addEventListener('mouseleave',off);
+})();
+/* research tally: each column's digit rolls like an odometer and lands on its count, once, as it scrolls into view */
+(()=>{const cols=[...document.querySelectorAll('.tally-col')];if(!cols.length)return;
+  const land=c=>{const n=c.querySelector('.tally-n');n.querySelector('.roll').style.setProperty('--d',+n.dataset.n+10);c.classList.add('go')};
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)){
+    cols.forEach(c=>{c.querySelector('.roll').style.transition='none';land(c)});return}
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){land(e.target);io.unobserve(e.target)}}),{threshold:.5});
+  cols.forEach(c=>io.observe(c));
 })();
 /* media filter */
 document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{

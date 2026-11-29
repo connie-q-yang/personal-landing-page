@@ -173,7 +173,7 @@
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <link rel="preload" href="assets/fonts/satoshi-500.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/styles.css?v=4">
+    <link rel="stylesheet" href="assets/css/styles.css?v=8">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -220,13 +220,11 @@
     <section id="now">
         <div class="now glass">
             <div>
-                <span class="tag">Now solving for <i>n</i></span>
-                <h2 class="now-title">Nth AI: build the context your enterprise AI needs, simply by asking.</h2>
-                <p>Enterprise AI fails when systems disagree. Revenue means one thing in the ERP, another in the CRM, and a third in the board deck. I spent a decade watching this quietly break AI projects from the inside. Nexus is the product I wished existed.</p>
-                <p>Nexus does it from a plain-English request: it connects the data, builds the semantic model and governed knowledge graph, and runs inside the cloud a company already uses.</p>
+                <span class="now-kicker">Now solving for <i>n</i></span>
+                <h2 class="now-title">Nth AI makes enterprise data ready for AI.</h2>
+                <p>Ask in plain English. Nexus builds the governed context layer your AI runs on, inside the cloud you already use.</p>
                 <div class="links">
                     <a class="btn primary" href="https://nthai.app" target="_blank" rel="noopener">Visit nthai.app</a>
-                    <a class="btn ghost" href="https://nthai.app" target="_blank" rel="noopener">Book a walkthrough</a>
                 </div>
             </div>
             <figure class="recon" id="recon">
@@ -237,52 +235,42 @@
                     <div class="r src"><dt>Board deck</dt><dd>$46.7M</dd></div>
                     <div class="r out"><dt>Nexus, one governed answer<small>net revenue = bookings − refunds − credits issued before close</small></dt><dd>$47.9M</dd></div>
                 </dl>
-                <p class="recon-foot"><span>Illustrative numbers. Three answers, one solution.</span><span class="partner"><svg class="ms" viewBox="0 0 23 23" aria-hidden="true"><path fill="#f25022" d="M1 1h10v10H1z"/><path fill="#7fba00" d="M12 1h10v10H12z"/><path fill="#00a4ef" d="M1 12h10v10H1z"/><path fill="#ffb900" d="M12 12h10v10H12z"/></svg>Microsoft FY27 AI Native partner</span></p>
+                <p class="recon-foot"><span>Illustrative. Three answers, one solution.</span><span class="partner"><svg class="ms" viewBox="0 0 23 23" aria-hidden="true"><path fill="#f25022" d="M1 1h10v10H1z"/><path fill="#7fba00" d="M12 1h10v10H12z"/><path fill="#00a4ef" d="M1 12h10v10H1z"/><path fill="#ffb900" d="M12 12h10v10H12z"/></svg>Microsoft FY27 AI Native partner</span></p>
             </figure>
         </div>
     </section>
 
     <section id="expertise">
-        <div class="sec-head"><h2>What I build</h2><p>The sum of twelve years: research turned into products people pay for.</p></div>
-        <div class="ix glass">
-            <div class="ix-list" role="tablist" aria-label="What I build">
-                <button class="ix-tab" role="tab" id="tab-ctx" aria-controls="panel-ctx" aria-selected="true" tabindex="0"><span class="ix-sym" aria-hidden="true">∩</span><span class="ix-name">Context infrastructure for AI</span></button>
-                <button class="ix-tab" role="tab" id="tab-agents" aria-controls="panel-agents" aria-selected="false" tabindex="-1"><span class="ix-sym" aria-hidden="true">λ</span><span class="ix-name">Agentic AI products</span></button>
-                <button class="ix-tab" role="tab" id="tab-llm" aria-controls="panel-llm" aria-selected="false" tabindex="-1"><span class="ix-sym" aria-hidden="true">∞</span><span class="ix-name">LLM infrastructure</span></button>
-                <button class="ix-tab" role="tab" id="tab-evals" aria-controls="panel-evals" aria-selected="false" tabindex="-1"><span class="ix-sym" aria-hidden="true">Δ</span><span class="ix-name">Experimentation &amp; evals</span></button>
-                <button class="ix-tab" role="tab" id="tab-gtm" aria-controls="panel-gtm" aria-selected="false" tabindex="-1"><span class="ix-sym" aria-hidden="true">∫</span><span class="ix-name">Zero to enterprise revenue</span></button>
+        <div class="sec-head"><h2>What I build</h2></div>
+        <div class="set" id="set">
+            <span class="brace" aria-hidden="true">{</span>
+            <div class="tags">
+                <button type="button" class="tag tag-main" data-g="ctx" data-desc="The layer AI needs to give answers a business can trust, generated from plain English. It's what I'm building at Nth AI."><span class="tag-sym" aria-hidden="true">∩</span>Context infrastructure</button>
+                <button type="button" class="tag" data-g="ctx">Semantic models</button>
+                <button type="button" class="tag" data-g="agents">AI agents</button>
+                <button type="button" class="tag" data-g="llm">Inference</button>
+                <button type="button" class="tag" data-g="evals">A/B testing</button>
+                <button type="button" class="tag tag-main" data-g="agents" data-desc="Agents that take real actions inside the systems companies already run, grounded so they don't have to guess."><span class="tag-sym" aria-hidden="true">λ</span>Agentic AI</button>
+                <button type="button" class="tag" data-g="gtm">Pricing</button>
+                <button type="button" class="tag" data-g="ctx">Knowledge graphs</button>
+                <button type="button" class="tag" data-g="agents">RAG</button>
+                <button type="button" class="tag" data-g="llm">Guardrails</button>
+                <button type="button" class="tag tag-main" data-g="llm" data-desc="Inference, retrieval and guardrails that hold up in production, across Azure, GCP and AWS."><span class="tag-sym" aria-hidden="true">∞</span>LLM infrastructure</button>
+                <button type="button" class="tag" data-g="evals">Causal inference</button>
+                <button type="button" class="tag" data-g="gtm">Marketplace</button>
+                <button type="button" class="tag" data-g="ctx">Ontologies</button>
+                <button type="button" class="tag" data-g="agents">Copilots</button>
+                <button type="button" class="tag tag-main" data-g="evals" data-desc="Measuring what actually moves a product, from A/B tests at Microsoft scale to LLM evals. Both patents came from here."><span class="tag-sym" aria-hidden="true">Δ</span>Experimentation</button>
+                <button type="button" class="tag" data-g="llm">Azure</button>
+                <button type="button" class="tag" data-g="evals">LLM evals</button>
+                <button type="button" class="tag" data-g="gtm">Co-sell</button>
+                <button type="button" class="tag" data-g="ctx">Microsoft Fabric</button>
+                <button type="button" class="tag tag-main" data-g="gtm" data-desc="Taking a product from first demo to signed enterprise deals. Revenue is just the area under the curve."><span class="tag-sym" aria-hidden="true">∫</span>Zero to revenue</button>
+                <button type="button" class="tag" data-g="ctx">MCP</button>
             </div>
-            <div class="ix-panel" role="tabpanel" id="panel-ctx" aria-labelledby="tab-ctx">
-                <span class="ix-big" aria-hidden="true">∩</span>
-                <h3>Context infrastructure for AI</h3>
-                <p>The layer AI needs to give answers a business can trust: semantic models, ontologies and knowledge graphs, generated from plain English. It's what I'm building at Nth AI.</p>
-                <p class="ix-aside">Intersect every system and what's left is the truth.</p>
-            </div>
-            <div class="ix-panel" role="tabpanel" id="panel-agents" aria-labelledby="tab-agents" hidden>
-                <span class="ix-big" aria-hidden="true">λ</span>
-                <h3>Agentic AI products</h3>
-                <p>Agents that take real actions inside the systems companies already run, grounded in governed context so they don't have to guess.</p>
-                <p class="ix-aside">A function is only as good as its inputs.</p>
-            </div>
-            <div class="ix-panel" role="tabpanel" id="panel-llm" aria-labelledby="tab-llm" hidden>
-                <span class="ix-big" aria-hidden="true">∞</span>
-                <h3>LLM infrastructure</h3>
-                <p>Inference, retrieval and guardrails that hold up in production across Azure, GCP and AWS.</p>
-                <p class="ix-aside">Built to scale without diverging.</p>
-            </div>
-            <div class="ix-panel" role="tabpanel" id="panel-evals" aria-labelledby="tab-evals" hidden>
-                <span class="ix-big" aria-hidden="true">Δ</span>
-                <h3>Experimentation &amp; evals</h3>
-                <p>Measuring what actually moves a product, from client-side A/B tests at Microsoft scale to evals for LLM systems. Both of my patents came out of this work.</p>
-                <p class="ix-aside">If you can't measure the Δ, it didn't happen.</p>
-            </div>
-            <div class="ix-panel" role="tabpanel" id="panel-gtm" aria-labelledby="tab-gtm" hidden>
-                <span class="ix-big" aria-hidden="true">∫</span>
-                <h3>Zero to enterprise revenue</h3>
-                <p>Taking a product from first demo to signed enterprise deals: pricing, procurement, marketplace listings and hyperscaler co-sell.</p>
-                <p class="ix-aside">Revenue is just the area under the curve.</p>
-            </div>
+            <span class="brace" aria-hidden="true">}</span>
         </div>
+        <p class="set-cap" id="setCap" aria-live="polite"><span class="set-cap-sym" aria-hidden="true">x ∈</span><span id="setCapText">Hover or tap a tag to see what I mean.</span></p>
     </section>
 
     <section id="media">
@@ -323,41 +311,109 @@
     </section>
 
     <section id="research">
-        <div class="sec-head"><h2>Patents, research &amp; boards</h2><p>First author on two applied ML patents. Proofs below.</p></div>
-        <ol class="refs glass">
-            <li><a href="https://patents.google.com/patent/EP4158481A1" target="_blank" rel="noopener"><span class="ref-n">[1]</span><span class="ref-body"><span class="ref-t">Feature deployment readiness prediction</span><span class="ref-m">European patent EP4158481, first author</span></span><svg class="ref-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
-            <li><a href="https://patents.google.com/patent/US20230205659A1" target="_blank" rel="noopener"><span class="ref-n">[2]</span><span class="ref-body"><span class="ref-t">Using propensity score matching to determine metrics for unsampled computing devices</span><span class="ref-m">US patent application US20230205659, first author</span></span><svg class="ref-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
-            <li><a href="https://ieeexplore.ieee.org/document/8906676" target="_blank" rel="noopener"><span class="ref-n">[3]</span><span class="ref-body"><span class="ref-t">Comparing insights from inductive qualitative analysis versus automated NLP algorithms</span><span class="ref-m">IEEE publication</span></span><svg class="ref-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
-            <li><a href="https://www.washington.edu/datasciencemasters/industry-advisory-board/" target="_blank" rel="noopener"><span class="ref-n">[4]</span><span class="ref-body"><span class="ref-t">Industry Advisory Board, MS in Data Science</span><span class="ref-m">University of Washington</span></span><svg class="ref-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
-        </ol>
-    </section>
-
-    <section id="experience">
-        <div class="sec-head"><h2>Experience</h2><p>Monotonically increasing since 2013.</p></div>
-        <div class="xp glass">
-            <div class="row current"><span class="when">2026 – now</span><div><h3>Nth AI <span>Co-founder &amp; CEO</span></h3><p>Building Nexus: natural language to governed enterprise context, in the customer's own cloud.</p></div><span class="where">San Francisco</span></div>
-            <div class="row"><span class="when">2025 – 2026</span><div><h3>3Cloud <span>Director of ML &amp; AI</span></h3><p>Led a large ML, data science and AI practice with a $10M P&amp;L.</p></div><span class="where">San Francisco</span></div>
-            <div class="row"><span class="when">2023 – 2025</span><div><h3>DesignMind <span>VP of ML &amp; AI</span></h3><p>Built the generative AI and ML team from scratch and nearly doubled a flagship account.</p></div><span class="where">San Francisco</span></div>
-            <div class="row"><span class="when">2022 – 2023</span><div><h3>Passes <span>First employee, Head of Operations</span></h3><p>First hire at pre-seed. Built the founding team and hit $700K+ GMV in the first three months.</p></div><span class="where">Miami</span></div>
-            <div class="row"><span class="when">2021 – 2022</span><div><h3>Pallet <span>Lead Data Scientist</span></h3><p>Shipped the core ML pipeline at a seed-stage startup: 10x labeling throughput at half the cost.</p></div><span class="where">New York</span></div>
-            <div class="row"><span class="when">2016 – 2021</span><div><h3>Microsoft <span>Data Scientist</span></h3><p>One of the early applied AI scientists. Shipped models behind $150M+ in revenue across Windows, Xbox and HoloLens; two patents; founded Women in Data Science.</p></div><span class="where">Redmond</span></div>
-            <div class="row"><span class="when">2013 – 2016</span><div><h3>Carnegie Mellon <span>B.S. Computational &amp; Applied Mathematics</span></h3><p>Accelerated PhD track in discrete math; left to join Microsoft.</p></div><span class="where">Pittsburgh</span></div>
+        <div class="sec-head"><h2>Patents, research &amp; boards</h2></div>
+        <div class="tally glass" id="tally">
+            <div class="tally-col">
+                <div class="tally-n" data-n="2" aria-label="2"><span class="roll" aria-hidden="true">0123456789012</span></div>
+                <p class="tally-label">Patents, first author</p>
+                <ul><li><a href="https://patents.google.com/patent/EP4158481A1" target="_blank" rel="noopener"><span>Feature deployment readiness prediction</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><small>European patent</small></li><li><a href="https://patents.google.com/patent/US20230205659A1" target="_blank" rel="noopener"><span>Propensity score matching for unsampled devices</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><small>US patent application</small></li></ul>
+            </div>
+            <div class="tally-col">
+                <div class="tally-n" data-n="1" aria-label="1"><span class="roll" aria-hidden="true">0123456789012</span></div>
+                <p class="tally-label">Research paper</p>
+                <ul><li><a href="https://ieeexplore.ieee.org/document/8906676" target="_blank" rel="noopener"><span>Qualitative analysis vs. automated NLP</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><small>IEEE</small></li></ul>
+            </div>
+            <div class="tally-col">
+                <div class="tally-n" data-n="1" aria-label="1"><span class="roll" aria-hidden="true">0123456789012</span></div>
+                <p class="tally-label">Advisory board</p>
+                <ul><li><a href="https://www.washington.edu/datasciencemasters/industry-advisory-board/" target="_blank" rel="noopener"><span>MS in Data Science</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><small>University of Washington</small></li></ul>
+            </div>
         </div>
     </section>
 
+    <section id="experience">
+        <div class="sec-head"><h2>Experience</h2></div>
+        <ol class="tl" id="timeline">
+            <li class="tl-item is-current">
+                <span class="tl-when">2026 – now</span>
+                <span class="tl-node" aria-hidden="true"></span>
+                <div class="tl-body">
+                    <h3>Nth AI</h3>
+                    <p class="tl-role">Co-founder &amp; CEO<span class="tl-where">San Francisco</span></p>
+                    <p class="tl-desc">Building Nexus: natural language to governed enterprise context, in the customer's own cloud.</p>
+                </div>
+            </li>
+            <li class="tl-item">
+                <span class="tl-when">2025 – 2026</span>
+                <span class="tl-node" aria-hidden="true"></span>
+                <div class="tl-body">
+                    <h3>3Cloud</h3>
+                    <p class="tl-role">Director of ML &amp; AI<span class="tl-where">San Francisco</span></p>
+                    <p class="tl-desc">Joined through 3Cloud's acquisition of DesignMind. Led a large ML, data science and AI practice with a $10M P&amp;L.</p>
+                </div>
+            </li>
+            <li class="tl-item">
+                <span class="tl-when">2023 – 2025</span>
+                <span class="tl-node" aria-hidden="true"></span>
+                <div class="tl-body">
+                    <h3>DesignMind</h3>
+                    <p class="tl-role">VP of ML &amp; AI<span class="tl-where">San Francisco</span></p>
+                    <p class="tl-desc">Built the generative AI and ML team from scratch and nearly doubled a flagship account.</p>
+                    <p class="tl-note">Acquired by 3Cloud in 2025</p>
+                </div>
+            </li>
+            <li class="tl-item">
+                <span class="tl-when">2022 – 2023</span>
+                <span class="tl-node" aria-hidden="true"></span>
+                <div class="tl-body">
+                    <h3>Passes</h3>
+                    <p class="tl-role">First employee, Head of Operations<span class="tl-where">Miami</span></p>
+                    <p class="tl-desc">First hire at pre-seed. Built the founding team and hit $700K+ GMV in the first three months.</p>
+                </div>
+            </li>
+            <li class="tl-item">
+                <span class="tl-when">2021 – 2022</span>
+                <span class="tl-node" aria-hidden="true"></span>
+                <div class="tl-body">
+                    <h3>Pallet</h3>
+                    <p class="tl-role">Lead Data Scientist<span class="tl-where">New York</span></p>
+                    <p class="tl-desc">Shipped the core ML pipeline at a seed-stage startup: 10x labeling throughput at half the cost.</p>
+                </div>
+            </li>
+            <li class="tl-item">
+                <span class="tl-when">2016 – 2021</span>
+                <span class="tl-node" aria-hidden="true"></span>
+                <div class="tl-body">
+                    <h3>Microsoft</h3>
+                    <p class="tl-role">Data Scientist<span class="tl-where">Redmond</span></p>
+                    <p class="tl-desc">One of the early applied AI scientists. Shipped models behind $150M+ in revenue across Windows, Xbox and HoloLens; two patents; founded Women in Data Science.</p>
+                </div>
+            </li>
+            <li class="tl-item">
+                <span class="tl-when">2013 – 2016</span>
+                <span class="tl-node" aria-hidden="true"></span>
+                <div class="tl-body">
+                    <h3>Carnegie Mellon</h3>
+                    <p class="tl-role">B.S. Computational &amp; Applied Mathematics<span class="tl-where">Pittsburgh</span></p>
+                    <p class="tl-desc">Accelerated PhD track in discrete math; left to join Microsoft.</p>
+                </div>
+            </li>
+        </ol>
+    </section>
+
     <section id="contact" class="contact glass">
-        <h2>Let's find our common denominator</h2>
-        <p>Investors, enterprise leaders, and anyone working on making AI useful inside real companies: I'd love to hear from you.</p>
+        <h2>Get in touch</h2>
+        <p>Investors, enterprise leaders, and anyone building AI inside real companies: book time with me, send an email, or connect on LinkedIn.</p>
         <div class="cta">
-            <a class="btn primary" href="https://pilotlink.com/connie" target="_blank" rel="noopener">Get in touch</a>
+            <a class="btn primary" href="https://pilotlink.com/connie" target="_blank" rel="noopener">Book time</a>
             <a class="btn ghost" href="mailto:contactconnieyang@gmail.com">Email me</a>
             <a class="btn ghost" href="https://www.linkedin.com/in/connie-qin-yang/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
     </section>
 
-    <footer><span>© 2026 Connie Yang, San Francisco</span><span>Made with coffee and a little calculus. ∎</span></footer>
+    <footer><span>© 2026 Connie Yang, San Francisco</span><span>Made with coffee and a little matrix theory.</span></footer>
 </main>
 
-<script src="assets/js/main.js?v=4"></script>
+<script src="assets/js/main.js?v=9"></script>
 </body>
 </html>
