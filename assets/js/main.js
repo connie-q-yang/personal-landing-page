@@ -16,7 +16,7 @@
   /* the equation is a signature: it lights up only while the pointer is over the waves (right of the copy, near the band) */
   const hero=document.getElementById('top'),copy=hero.querySelector('.hero-copy'),eq=hero.querySelector('.hero-eq');
   const over=(x,y)=>{const h=hero.getBoundingClientRect(),c=copy.getBoundingClientRect();if(y<h.top||y>h.bottom)return false;
-    return innerWidth<760?y>c.bottom-40:x>c.right+24&&y>h.top+h.height*.22&&y<h.top+h.height*.92};
+    return innerWidth<760?y<h.top+Math.min(300,h.height*.4):x>c.right+24&&y>h.top+h.height*.22&&y<h.top+h.height*.92};
   const lite=on=>eq&&eq.classList.toggle('lit',on);
   hero.addEventListener('pointermove',e=>lite(over(e.clientX,e.clientY)),{passive:true});
   hero.addEventListener('pointerdown',e=>lite(over(e.clientX,e.clientY)),{passive:true});
@@ -40,6 +40,16 @@ document.getElementById('vid').addEventListener('click',function(){
     t.addEventListener('click',()=>{active===t.dataset.g&&matchMedia('(hover: none)').matches?off():on(t.dataset.g)})});
   set.addEventListener('mouseleave',off);
   window.lightGroup=on;
+  /* touch screens have no hover: draw the braces in, then step through the five areas on their own until the visitor taps a tag */
+  const touch=matchMedia('(hover: none)').matches,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!('IntersectionObserver' in window)){set.classList.add('in');return}
+  const G=['ctx','agents','llm','evals','gtm'];let k=0,cyc=null,taken=false;
+  const stop=()=>{clearInterval(cyc);cyc=null};
+  tags.forEach(t=>t.addEventListener('click',()=>{taken=true;stop()}));
+  new IntersectionObserver(es=>{const vis=es[0].isIntersecting;if(vis)set.classList.add('in');
+    if(!touch||still||taken)return;
+    if(vis&&!cyc){on(G[k]);cyc=setInterval(()=>{k=(k+1)%G.length;on(G[k])},2600)}
+    else if(!vis&&cyc){stop();off()}},{threshold:.35}).observe(set);
 })();
 /* research deck: a stack of cards; the front card shuffles to the back on a timer, via the arrows, the index, a swipe, or a click on a card behind */
 (()=>{const deck=document.getElementById('deck');if(!deck)return;

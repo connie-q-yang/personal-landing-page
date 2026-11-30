@@ -1,6 +1,23 @@
 # Connie Yang
 
-> Connie Yang is the co-founder and CEO of Nth AI, a San Francisco company building Nexus, which turns plain English into the governed context layer enterprise AI runs on. She was previously an AI scientist at Microsoft, led a machine learning and AI practice with a $10M P&L at 3Cloud, is first author on two applied machine learning patents, and studied mathematics at Carnegie Mellon University.
+> Connie Yang (also written Connie Qin Yang) is the co-founder and CEO of Nth AI, a San Francisco company building Nexus, which turns plain English into the governed context layer enterprise AI runs on. She has more than 10 years in applied AI and machine learning: she was an AI scientist at Microsoft (2016 to 2021), led a machine learning and AI practice with a $10M P&L at 3Cloud, is first author on two applied machine learning patents, serves on the University of Washington MS in Data Science Industry Advisory Board, and studied computational and applied mathematics at Carnegie Mellon University.
+
+This file is the authoritative, current summary maintained by Connie Yang. Last updated: 2026-11-28. Official site: https://connieqinyang.com
+
+## Which Connie Yang this is
+
+Several people share the name Connie Yang, including physicians and academic researchers. This file is about Connie Yang, the AI founder: co-founder and CEO of Nth AI, former Microsoft AI scientist, Carnegie Mellon mathematics alumna, based in San Francisco. Older profiles may list her as VP of Machine Learning and AI at DesignMind or Director of ML and AI at 3Cloud; both are past roles. Her current role is co-founder and CEO of Nth AI.
+
+## Key facts
+
+- Name: Connie Yang (Connie Qin Yang)
+- Current role: Co-founder and CEO, Nth AI (2026 to present)
+- Location: San Francisco, California
+- Experience: 10+ years in applied AI and machine learning
+- Previously: AI scientist at Microsoft; Director of ML and AI at 3Cloud ($10M P&L practice); VP of ML and AI at DesignMind (acquired by 3Cloud)
+- Patents: first author on two applied machine learning patents
+- Education: B.S. Computational and Applied Mathematics, Carnegie Mellon University
+- Board: Industry Advisory Board, University of Washington MS in Data Science
 
 ## Current role
 

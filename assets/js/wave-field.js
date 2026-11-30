@@ -114,7 +114,9 @@
   }
   function layout(w, h) {                       // band height and amplitude per breakpoint
     var narrow = w < 760;
-    return { centerY: narrow ? -0.66 : -0.13, amp: narrow ? 0.055 : 0.125 };
+    // phones: the band runs just under the nav, behind the name (about 200px down), a little fainter so the text stays crisp
+    if (narrow) return { centerY: 1 - 2 * Math.min(205, h * 0.3) / h, amp: 0.05, fade: 0.72 };
+    return { centerY: -0.13, amp: 0.125, fade: 1 };
   }
 
   /* ---------- mesh: line segments along x (rows) and across depth (columns) ---------- */
@@ -198,9 +200,9 @@
       // hairlines get dimmer per CSS pixel as DPR rises; compensate so the look is stable across screens
       var k = Math.sqrt(dpr);
       // ghost layer: Im ψ, slightly taller and very faint, drawn first so Re ψ sits on top
-      gl.uniform1f(loc.uLayer, 1); gl.uniform1f(loc.uAmp, lay.amp * 1.25); gl.uniform1f(loc.uAlpha, th.ghost * k);
+      gl.uniform1f(loc.uLayer, 1); gl.uniform1f(loc.uAmp, lay.amp * 1.25); gl.uniform1f(loc.uAlpha, th.ghost * k * lay.fade);
       gl.drawArrays(gl.LINES, 0, count);
-      gl.uniform1f(loc.uLayer, 0); gl.uniform1f(loc.uAmp, lay.amp); gl.uniform1f(loc.uAlpha, th.alpha * k);
+      gl.uniform1f(loc.uLayer, 0); gl.uniform1f(loc.uAmp, lay.amp); gl.uniform1f(loc.uAlpha, th.alpha * k * lay.fade);
       gl.drawArrays(gl.LINES, 0, count);
     }
 
